@@ -1,0 +1,2 @@
+participant_id,trade,intake_date,evidence_status,referral_status,assessment_status,result_status,barrier_code,next_action_date,evidence_source
+SK-001,example trade,2027-02-01,needs_one_item,not_submitted,pending,not_available,evidence_gap,2027-02-05,participant_confirmation
